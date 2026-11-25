@@ -1,4 +1,4 @@
 date=2026-11-25
-seq=142
-ts=1795578440
-scope=emv-crc16
+seq=143
+ts=1795578446
+scope=qr-encoder

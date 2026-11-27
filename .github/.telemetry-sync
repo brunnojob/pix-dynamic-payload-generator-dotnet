@@ -1,4 +1,4 @@
 date=2026-11-27
-seq=75
-ts=1795750302
-scope=validator
+seq=76
+ts=1795750303
+scope=emv-crc16

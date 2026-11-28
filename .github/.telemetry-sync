@@ -1,4 +1,4 @@
 date=2026-11-28
-seq=294
-ts=1795891477
-scope=txid
+seq=295
+ts=1795891482
+scope=emv-crc16
